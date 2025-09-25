@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|c:\\users\\adminstrator\\downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\serviceusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\serviceusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52678E28-A660-47AD-B9C8-5C3DAB71278C}|BusinessLayer\\BusinessLayer.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\businesslayer\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52678E28-A660-47AD-B9C8-5C3DAB71278C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|c:\\users\\adminstrator\\downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\serviceusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\serviceusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|c:\\users\\adminstrator\\downloads\\n5hotelmanager-master\\n5hotelmanager-master\\datalayer\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|c:\\users\\adminstrator\\downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|c:\\users\\adminstrator\\downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\datalayer\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|c:\\users\\adminstrator\\downloads\\n5hotelmanager-master\\n5hotelmanager-master\\datalayer\\roomhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\roomhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|c:\\users\\adminstrator\\downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\roms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\roms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\apphotelmanager\\roms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F536FB4-B501-400D-9221-CBD0FFD257AA}|AppHotelManager\\AppHotelManager.csproj|solutionrelative:apphotelmanager\\roms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AppHotelManager||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52678E28-A660-47AD-B9C8-5C3DAB71278C}|BusinessLayer\\BusinessLayer.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\businesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52678E28-A660-47AD-B9C8-5C3DAB71278C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\datalayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{287D1D32-A1F5-424C-B502-D0AC452474B7}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 326,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceUsageForm.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\ServiceUsageForm.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\ServiceUsageForm.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\ServiceUsageForm.cs",
+              "RelativeToolTip": "AppHotelManager\\ServiceUsageForm.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAGsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:38:09.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Menu.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\Menu.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Menu.cs [Design]",
+              "RelativeToolTip": "AppHotelManager\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:16:14.928Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\BookingForm.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\BookingForm.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\BookingForm.cs [Design]",
+              "RelativeToolTip": "AppHotelManager\\BookingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:40:40.806Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\BusinessLayer\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\BusinessLayer\\DatabaseHelper.cs",
+              "RelativeToolTip": "BusinessLayer\\DatabaseHelper.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:37:45.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceUsageForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\ServiceUsageForm.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\ServiceUsageForm.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\ServiceUsageForm.cs [Design]",
+              "RelativeToolTip": "AppHotelManager\\ServiceUsageForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:33:07.721Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Menu.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\Menu.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Menu.cs",
+              "RelativeToolTip": "AppHotelManager\\Menu.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAswDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:04:36.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingForm.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\BookingForm.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\BookingForm.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\BookingForm.cs",
+              "RelativeToolTip": "AppHotelManager\\BookingForm.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAIwH4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:42:11.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\Service.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Service.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\Service.cs",
+              "RelativeToolTip": "DataLayer\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:44:01.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Rooms.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\Rooms.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Rooms.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\Rooms.cs",
+              "RelativeToolTip": "DataLayer\\Rooms.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T09:15:12.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoomHistory.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\RoomHistory.cs",
+              "RelativeDocumentMoniker": "DataLayer\\RoomHistory.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\RoomHistory.cs",
+              "RelativeToolTip": "DataLayer\\RoomHistory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T15:12:05.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Login.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\Login.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Login.cs [Design]",
+              "RelativeToolTip": "AppHotelManager\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T03:45:43.844Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Roms.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Roms.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\Roms.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Roms.cs [Design]",
+              "RelativeToolTip": "AppHotelManager\\Roms.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:21:23.317Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Login.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\Login.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Login.cs",
+              "RelativeToolTip": "AppHotelManager\\Login.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA3wEIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T04:02:41.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Program.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\Program.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Program.cs",
+              "RelativeToolTip": "AppHotelManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:51:23.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Roms.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Roms.cs",
+              "RelativeDocumentMoniker": "AppHotelManager\\Roms.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\Roms.cs",
+              "RelativeToolTip": "AppHotelManager\\Roms.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwHsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T09:11:41.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppHotelManager",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\AppHotelManager.csproj",
+              "RelativeDocumentMoniker": "AppHotelManager\\AppHotelManager.csproj",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\AppHotelManager\\AppHotelManager.csproj",
+              "RelativeToolTip": "AppHotelManager\\AppHotelManager.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-19T10:19:03.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\BusinessLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\BusinessLayer\\Class1.cs",
+              "RelativeToolTip": "BusinessLayer\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:15:15.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Adminstrator\\Downloads\\n5hotelmanager-master\\n5hotelmanager-master\\DataLayer\\Class1.cs",
+              "RelativeToolTip": "DataLayer\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:14:43.729Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
